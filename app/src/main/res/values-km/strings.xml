@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">កម្មវិធីតាមដានចំណាយ</string>
+    <string name="logo_description">និមិត្តសញ្ញា</string>
+    <string name="app_title">កម្មវិធីតាមដានចំណាយ</string>
+    <string name="amount_label">ចំនួនទឹកប្រាក់</string>
+    <string name="amount_hint">ចំនួនទឹកប្រាក់</string>
+    <string name="currency_usd">ដុល្លារ</string>
+    <string name="currency_khr">រៀល</string>
+    <string name="category_label">ប្រភេទ</string>
+    <string name="add_category_description">បន្ថែមប្រភេទ</string>
+    <string name="remark_label">កំណត់ចំណាំ</string>
+    <string name="remark_hint">កំណត់ចំណាំ</string>
+    <string name="add_expense_button">បន្ថែមចំណាយ</string>
+
+    <string name="email_hint">អ៊ីមែល</string>
+    <string name="password_hint">ពាក្យសម្ងាត់</string>
+    <string name="login_button">ចូល</string>
+    <string name="register_button">ចុះឈ្មោះ</string>
+    <string name="logout_button">ចាកចេញ</string>
+    <string name="go_to_login_button">ទៅកាន់หน้าចូល</string>
+    <string name="go_to_register_button">ទៅកាន់หน้าចុះឈ្មោះ</string>
+
+    <string name="navigation_overview">ទិដ្ឋភាពទូទៅ</string>
+    <string name="navigation_add">បន្ថែម</string>
+    <string name="navigation_views">ទិដ្ឋភាព</string>
+    <string name="navigation_menu">ម៉ឺនុយ</string>
+
+    <string name="summary_title">សង្ខេប</string>
+    <string name="date_label">កាលបរិច្ឆេទ</string>
+    <string name="expense_detail_title">ព័ត៌មានលម្អិតអំពីចំណាយ</string>
+    <string name="transaction_count_label">%d ប្រតិបត្តិការ</string>
+
+    <string name="add_expense_title">បន្ថែមចំណាយ</string>
+    <string name="add_category_title">បន្ថែមប្រភេទថ្មី</string>
+    <string name="add_category_hint">ឈ្មោះប្រភេទ</string>
+    <string name="add_button">បន្ថែម</string>
+    <string name="cancel_button">បោះបង់</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ការកំណត់</string>
+    <string name="language_title">ភាសា</string>
+
+    <string-array name="expense_categories">
+        <item>អាហារ</item>
+        <item>ការដឹកជញ្ជូន</item>
+        <item>ការកំសាន្ត</item>
+        <item>ផ្សេងៗ</item>
+    </string-array>
+
+    <string-array name="language_entries">
+        <item>អង់គ្លេស</item>
+        <item>ខ្មែរ</item>
+    </string-array>
+</resources>

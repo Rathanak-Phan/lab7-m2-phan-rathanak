@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Theme Colors -->
+    <color name="colorPrimary">#000000</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#000000</color>
+    <color name="colorOutline">#BDBDBD</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_blue">#4285F4</color>
+    <color name="chart_green">#34A853</color>
+    <color name="chart_purple">#8E44AD</color>
+    <color name="chart_yellow">#F4B400</color>
+    <color name="chart_red">#EA4335</color>
+</resources>

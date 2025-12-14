@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">expense_tracker</string>
+    <string name="logo_description">Logo</string>
+    <string name="app_title">Expense Tracker</string>
+    <string name="amount_label">Amount</string>
+    <string name="amount_hint">Amount</string>
+    <string name="currency_usd">USD</string>
+    <string name="currency_khr">KHR</string>
+    <string name="category_label">Category</string>
+    <string name="add_category_description">Add category</string>
+    <string name="remark_label">Remark</string>
+    <string name="remark_hint">Remark</string>
+    <string name="add_expense_button">Add Expense</string>
+
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="logout_button">Logout</string>
+    <string name="go_to_login_button">Go to Login</string>
+    <string name="go_to_register_button">Go to Register</string>
+
+    <string name="navigation_overview">Overview</string>
+    <string name="navigation_add">Add</string>
+    <string name="navigation_views">Views</string>
+    <string name="navigation_menu">Menu</string>
+
+    <string name="summary_title">Summary</string>
+    <string name="date_label">Date</string>
+    <string name="expense_detail_title">Expense Detail</string>
+    <string name="transaction_count_label">%d Transactions</string>
+
+    <string name="add_expense_title">Add Expense</string>
+    <string name="add_category_title">Add New Category</string>
+    <string name="add_category_hint">Category Name</string>
+    <string name="add_button">Add</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language_title">Language</string>
+    <string name="language_preference_key">language_preference</string>
+    <string name="english_language_value">en</string>
+    <string name="khmer_language_value">km</string>
+
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transportation</item>
+        <item>Entertainment</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="language_entries">
+        <item>English</item>
+        <item>Khmer</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item>
+        <item>km</item>
+    </string-array>
+</resources>
